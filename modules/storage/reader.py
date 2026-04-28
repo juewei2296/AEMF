@@ -15,6 +15,16 @@ class Reader:
     def __init__(self, base_path=None):
         self.base_path = Path(base_path) if base_path else Path.cwd()
         
+    def read_file(self, file_path):
+        """读取文件（测试接口）"""
+        try:
+            full_path = Path(file_path) if Path(file_path).is_absolute() else self.base_path / file_path
+            with open(full_path, 'r', encoding='utf-8') as f:
+                content = f.read()
+            return content
+        except Exception as e:
+            raise e
+    
     def read_text(self, file_path):
         """读取文本文件"""
         try:

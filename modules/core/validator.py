@@ -45,6 +45,36 @@ class Validator:
             
         return results
     
+    def validate_project(self, path=None):
+        """验证整个项目（测试接口）"""
+        check_path = Path(path) if path else self.base_path
+        
+        result = {
+            "valid": True,
+            "path": str(check_path),
+            "modules": [],
+            "errors": []
+        }
+        
+        # 检查核心模块是否存在
+        core_modules = ['lifecycle', 'validator', 'indexer']
+        for module in core_modules:
+            module_path = check_path / "modules" / "core" / f"{module}.py"
+            if module_path.exists():
+                result["modules"].append(module)
+            else:
+                result["errors"].append(f"缺少模块: {module}")
+                result["valid"] = False
+        
+        # 检查文档
+        for doc in self.REQUIRED_DOCS:
+            doc_path = check_path / doc
+            if not doc_path.exists():
+                result["errors"].append(f"缺少文档: {doc}")
+                result["valid"] = False
+                
+        return result
+    
     def validate_encoding(self, file_path):
         """验证文件编码（检查是否为UTF-8）"""
         try:
@@ -80,10 +110,14 @@ if __name__ == "__main__":
         if command == "structure":
             result = validator.validate_structure()
             print(json.dumps(result, indent=2, ensure_ascii=False))
+        elif command == "project":
+            path = sys.argv[2] if len(sys.argv) > 2 else '.'
+            result = validator.validate_project(path)
+            print(json.dumps(result, indent=2, ensure_ascii=False))
         elif command == "all":
             result = validator.validate_all()
             print(json.dumps(result, indent=2, ensure_ascii=False))
         else:
             print(f"未知命令: {command}")
     else:
-        print("用法: python validator.py [structure|all]")
+        print("用法: python validator.py [structure|project|all]")

@@ -1,0 +1,537 @@
+{
+  "version": "1.0",
+  "created_at": "2026-04-28T13:17:23.280013",
+  "base_path": ".",
+  "files": {
+    "README.md": {
+      "size": 1344,
+      "modified": "2026-04-28T12:13:58.602105",
+      "extension": ".md"
+    },
+    "run_test.bat": {
+      "size": 78,
+      "modified": "2026-04-28T13:06:16.378630",
+      "extension": ".bat"
+    },
+    "test_all.py": {
+      "size": 5551,
+      "modified": "2026-04-28T13:08:25.038651",
+      "extension": ".py"
+    },
+    "_tmp_backup.txt": {
+      "size": 4681,
+      "modified": "2026-04-28T12:23:22.594465",
+      "extension": ".txt"
+    },
+    "_tmp_diff.txt": {
+      "size": 4074,
+      "modified": "2026-04-28T12:21:07.051564",
+      "extension": ".txt"
+    },
+    "_tmp_diff_fix.txt": {
+      "size": 4098,
+      "modified": "2026-04-28T13:16:48.374204",
+      "extension": ".txt"
+    },
+    "_tmp_git_wrapper.txt": {
+      "size": 4833,
+      "modified": "2026-04-28T12:19:59.372335",
+      "extension": ".txt"
+    },
+    "_tmp_git_wrapper_fix.txt": {
+      "size": 6192,
+      "modified": "2026-04-28T13:14:28.725907",
+      "extension": ".txt"
+    },
+    "_tmp_history.txt": {
+      "size": 5343,
+      "modified": "2026-04-28T12:20:35.356803",
+      "extension": ".txt"
+    },
+    "_tmp_history_fixed.txt": {
+      "size": 5400,
+      "modified": "2026-04-28T12:29:01.557354",
+      "extension": ".txt"
+    },
+    "_tmp_indexer.txt": {
+      "size": 3248,
+      "modified": "2026-04-28T12:17:52.862994",
+      "extension": ".txt"
+    },
+    "_tmp_indexer_fix.txt": {
+      "size": 3424,
+      "modified": "2026-04-28T13:12:36.346012",
+      "extension": ".txt"
+    },
+    "_tmp_init.txt": {
+      "size": 1843,
+      "modified": "2026-04-28T12:21:31.542967",
+      "extension": ".txt"
+    },
+    "_tmp_lifecycle.txt": {
+      "size": 3289,
+      "modified": "2026-04-28T12:16:22.440906",
+      "extension": ".txt"
+    },
+    "_tmp_lifecycle_fix.txt": {
+      "size": 3275,
+      "modified": "2026-04-28T13:10:00.494957",
+      "extension": ".txt"
+    },
+    "_tmp_query.txt": {
+      "size": 3048,
+      "modified": "2026-04-28T12:22:05.193640",
+      "extension": ".txt"
+    },
+    "_tmp_reader.txt": {
+      "size": 3501,
+      "modified": "2026-04-28T12:18:20.657704",
+      "extension": ".txt"
+    },
+    "_tmp_reader_fix.txt": {
+      "size": 3880,
+      "modified": "2026-04-28T13:15:37.893621",
+      "extension": ".txt"
+    },
+    "_tmp_refactor.txt": {
+      "size": 4801,
+      "modified": "2026-04-28T12:22:52.648968",
+      "extension": ".txt"
+    },
+    "_tmp_run_test.bat.txt": {
+      "size": 74,
+      "modified": "2026-04-28T13:05:07.439768",
+      "extension": ".txt"
+    },
+    "_tmp_test.bat.txt": {
+      "size": 398,
+      "modified": "2026-04-28T12:25:27.374269",
+      "extension": ".txt"
+    },
+    "_tmp_test_all.py": {
+      "size": 5970,
+      "modified": "2026-04-28T13:04:22.864744",
+      "extension": ".py"
+    },
+    "_tmp_test_all_v2.txt": {
+      "size": 5373,
+      "modified": "2026-04-28T13:08:04.199794",
+      "extension": ".txt"
+    },
+    "_tmp_test_history.bat.txt": {
+      "size": 96,
+      "modified": "2026-04-28T12:30:35.995331",
+      "extension": ".txt"
+    },
+    "_tmp_validator.txt": {
+      "size": 3038,
+      "modified": "2026-04-28T12:17:15.504877",
+      "extension": ".txt"
+    },
+    "_tmp_validator_fix.txt": {
+      "size": 4302,
+      "modified": "2026-04-28T13:11:09.846254",
+      "extension": ".txt"
+    },
+    "_tmp_writer.txt": {
+      "size": 4170,
+      "modified": "2026-04-28T12:18:51.729137",
+      "extension": ".txt"
+    },
+    ".git\\COMMIT_EDITMSG": {
+      "size": 66,
+      "modified": "2026-04-28T12:31:37.009230",
+      "extension": ""
+    },
+    ".git\\config": {
+      "size": 178,
+      "modified": "2026-04-28T12:13:58.422099",
+      "extension": ""
+    },
+    ".git\\description": {
+      "size": 73,
+      "modified": "2026-04-28T12:13:10.838339",
+      "extension": ""
+    },
+    ".git\\HEAD": {
+      "size": 23,
+      "modified": "2026-04-28T12:13:11.027443",
+      "extension": ""
+    },
+    ".git\\index": {
+      "size": 1711,
+      "modified": "2026-04-28T12:31:37.009230",
+      "extension": ""
+    },
+    "docs\\ARCHITECTURE.md": {
+      "size": 3782,
+      "modified": "2026-04-28T12:14:14.609859",
+      "extension": ".md"
+    },
+    "docs\\CHANGELOG.md": {
+      "size": 688,
+      "modified": "2026-04-28T12:14:42.469046",
+      "extension": ".md"
+    },
+    "docs\\DECISIONS.md": {
+      "size": 2566,
+      "modified": "2026-04-28T12:14:42.442160",
+      "extension": ".md"
+    },
+    "scripts\\backup.py": {
+      "size": 4827,
+      "modified": "2026-04-28T12:23:49.834330",
+      "extension": ".py"
+    },
+    "scripts\\init.py": {
+      "size": 1926,
+      "modified": "2026-04-28T12:22:07.952059",
+      "extension": ".py"
+    },
+    "scripts\\query.py": {
+      "size": 3143,
+      "modified": "2026-04-28T12:22:53.408283",
+      "extension": ".py"
+    },
+    "scripts\\refactor.py": {
+      "size": 4942,
+      "modified": "2026-04-28T12:23:23.541946",
+      "extension": ".py"
+    },
+    ".git\\hooks\\applypatch-msg.sample": {
+      "size": 478,
+      "modified": "2026-04-28T12:13:10.872374",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\commit-msg.sample": {
+      "size": 896,
+      "modified": "2026-04-28T12:13:10.899310",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\fsmonitor-watchman.sample": {
+      "size": 4726,
+      "modified": "2026-04-28T12:13:10.902416",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\post-update.sample": {
+      "size": 189,
+      "modified": "2026-04-28T12:13:10.902416",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-applypatch.sample": {
+      "size": 424,
+      "modified": "2026-04-28T12:13:10.907437",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-commit.sample": {
+      "size": 1649,
+      "modified": "2026-04-28T12:13:10.922357",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-merge-commit.sample": {
+      "size": 416,
+      "modified": "2026-04-28T12:13:10.957320",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-push.sample": {
+      "size": 1374,
+      "modified": "2026-04-28T12:13:10.962433",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-rebase.sample": {
+      "size": 4898,
+      "modified": "2026-04-28T12:13:10.980689",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\pre-receive.sample": {
+      "size": 544,
+      "modified": "2026-04-28T12:13:10.982774",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\prepare-commit-msg.sample": {
+      "size": 1492,
+      "modified": "2026-04-28T12:13:10.982774",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\push-to-checkout.sample": {
+      "size": 2783,
+      "modified": "2026-04-28T12:13:10.987285",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\sendemail-validate.sample": {
+      "size": 2308,
+      "modified": "2026-04-28T12:13:10.990824",
+      "extension": ".sample"
+    },
+    ".git\\hooks\\update.sample": {
+      "size": 3650,
+      "modified": "2026-04-28T12:13:10.992371",
+      "extension": ".sample"
+    },
+    ".git\\info\\exclude": {
+      "size": 240,
+      "modified": "2026-04-28T12:13:10.992898",
+      "extension": ""
+    },
+    ".git\\logs\\HEAD": {
+      "size": 700,
+      "modified": "2026-04-28T12:31:37.185643",
+      "extension": ""
+    },
+    ".git\\logs\\refs\\heads\\master": {
+      "size": 700,
+      "modified": "2026-04-28T12:31:37.185643",
+      "extension": ""
+    },
+    ".git\\objects\\0b\\57e9c42e0bf3bc04499f0d96fed9e4319b595f": {
+      "size": 251,
+      "modified": "2026-04-28T12:15:00.146370",
+      "extension": ""
+    },
+    ".git\\objects\\16\\398351a85c05e29fa07d86365ac5272aca9f08": {
+      "size": 122,
+      "modified": "2026-04-28T12:31:36.618598",
+      "extension": ""
+    },
+    ".git\\objects\\23\\60a337d64bda5423021ce51ff1e3448a6c2c3e": {
+      "size": 1553,
+      "modified": "2026-04-28T12:23:49.988802",
+      "extension": ""
+    },
+    ".git\\objects\\34\\dfd0b75add2f1da6fbe8d772f0ff6c9e7daa85": {
+      "size": 1596,
+      "modified": "2026-04-28T12:23:49.959328",
+      "extension": ""
+    },
+    ".git\\objects\\3c\\4f923b20a677e2234ee047a48a3b45e89ec052": {
+      "size": 1055,
+      "modified": "2026-04-28T12:23:49.865580",
+      "extension": ""
+    },
+    ".git\\objects\\3f\\226056d66ebcd81fd72a90332788e9953d16d0": {
+      "size": 148,
+      "modified": "2026-04-28T12:24:09.545336",
+      "extension": ""
+    },
+    ".git\\objects\\44\\ee14a7c35460ea8999a619ea8eece136d969aa": {
+      "size": 1405,
+      "modified": "2026-04-28T12:23:49.928084",
+      "extension": ""
+    },
+    ".git\\objects\\4b\\3fea59c8a518216e64e45e46ce386b06d56860": {
+      "size": 211,
+      "modified": "2026-04-28T12:15:00.086393",
+      "extension": ""
+    },
+    ".git\\objects\\56\\3a4712d9c23610bd8eae44008df43b48436994": {
+      "size": 333,
+      "modified": "2026-04-28T12:24:09.653387",
+      "extension": ""
+    },
+    ".git\\objects\\5e\\c02018b17bbaa157987eabca63f3329ca607c3": {
+      "size": 1329,
+      "modified": "2026-04-28T12:23:49.803078",
+      "extension": ""
+    },
+    ".git\\objects\\5f\\ed3f09472c77d7f44c0cfad3a5390e90f57fc9": {
+      "size": 914,
+      "modified": "2026-04-28T12:23:50.066976",
+      "extension": ""
+    },
+    ".git\\objects\\6a\\622b544fe304e082e09972e73a90b47764f318": {
+      "size": 1598,
+      "modified": "2026-04-28T12:31:36.384229",
+      "extension": ""
+    },
+    ".git\\objects\\80\\f5c19211cfa62b7bc78599c798858ee5a3843e": {
+      "size": 1534,
+      "modified": "2026-04-28T12:23:50.145082",
+      "extension": ""
+    },
+    ".git\\objects\\89\\53aeec3841a27cdc18368216fc8b61872f2389": {
+      "size": 112,
+      "modified": "2026-04-28T12:24:09.514087",
+      "extension": ""
+    },
+    ".git\\objects\\9e\\c94b8ba8b1b38f459af1028adbca0587519d0a": {
+      "size": 492,
+      "modified": "2026-04-28T12:14:59.851448",
+      "extension": ""
+    },
+    ".git\\objects\\a3\\f5ea3b8c76b9fd2bd5a240f5fc246e171e1858": {
+      "size": 1282,
+      "modified": "2026-04-28T12:23:49.834330",
+      "extension": ""
+    },
+    ".git\\objects\\aa\\233cf6e4e8ee1c60444dadbcd95e6ed15ff48c": {
+      "size": 123,
+      "modified": "2026-04-28T12:24:09.183113",
+      "extension": ""
+    },
+    ".git\\objects\\ac\\bb0cde5b10223b7d02f42dd7738cf37641da50": {
+      "size": 181,
+      "modified": "2026-04-28T12:24:09.592209",
+      "extension": ""
+    },
+    ".git\\objects\\af\\922712452725080221d344b01c243bf39fc6b0": {
+      "size": 269,
+      "modified": "2026-04-28T12:23:49.697928",
+      "extension": ""
+    },
+    ".git\\objects\\b7\\84e31bc6a3e9634324a0d35cf63c7671cb256b": {
+      "size": 121,
+      "modified": "2026-04-28T12:24:09.467204",
+      "extension": ""
+    },
+    ".git\\objects\\b9\\2722449bc01e6a547f08c2ee6b9dfe390987f7": {
+      "size": 187,
+      "modified": "2026-04-28T12:15:42.334908",
+      "extension": ""
+    },
+    ".git\\objects\\bc\\28f505e10bea08e75bb489292ef6bd092de54f": {
+      "size": 1643,
+      "modified": "2026-04-28T12:24:08.979989",
+      "extension": ""
+    },
+    ".git\\objects\\bf\\83c7a5507b51d8478a1293ba61b2f60f3c4115": {
+      "size": 83,
+      "modified": "2026-04-28T12:24:09.420357",
+      "extension": ""
+    },
+    ".git\\objects\\c3\\75ab3c623df04a2f4278776edc7d5e662f01a3": {
+      "size": 130,
+      "modified": "2026-04-28T12:15:00.041511",
+      "extension": ""
+    },
+    ".git\\objects\\c8\\337dced4753ca475e5a3b0f93f36eb377a208a": {
+      "size": 84,
+      "modified": "2026-04-28T12:15:42.263535",
+      "extension": ""
+    },
+    ".git\\objects\\cb\\f52021b84ceb13cdb4175ddba513a945d61927": {
+      "size": 181,
+      "modified": "2026-04-28T12:31:36.774852",
+      "extension": ""
+    },
+    ".git\\objects\\ce\\5c8c8208ef55f903ae53e8e70c41ea9e8edb56": {
+      "size": 1308,
+      "modified": "2026-04-28T12:23:49.756211",
+      "extension": ""
+    },
+    ".git\\objects\\d4\\5677694c102b136c6ff5e8d91d8b6ed06ed796": {
+      "size": 112,
+      "modified": "2026-04-28T12:31:36.712348",
+      "extension": ""
+    },
+    ".git\\objects\\d6\\1389058d73dd71117c5c04f83ac5b8a7428ffa": {
+      "size": 1282,
+      "modified": "2026-04-28T12:23:49.896834",
+      "extension": ""
+    },
+    ".git\\objects\\d6\\fca9febad8b9c3c5a82cd0268623617ab780cf": {
+      "size": 2024,
+      "modified": "2026-04-28T12:14:59.851448",
+      "extension": ""
+    },
+    ".git\\objects\\da\\779ba776caa183b0b3615156880090cee59f64": {
+      "size": 774,
+      "modified": "2026-04-28T12:14:59.846394",
+      "extension": ""
+    },
+    ".git\\objects\\da\\8da925c679aeec31b462eadd391a744148f30f": {
+      "size": 233,
+      "modified": "2026-04-28T12:31:37.018749",
+      "extension": ""
+    },
+    ".git\\objects\\ee\\0d84ede51956e8da85ca81facd0b18fca0adbd": {
+      "size": 1005,
+      "modified": "2026-04-28T12:23:50.113832",
+      "extension": ""
+    },
+    ".git\\objects\\f3\\bea64ffcd04fcb66fc82152cbe79f6e251853c": {
+      "size": 1281,
+      "modified": "2026-04-28T12:14:59.851448",
+      "extension": ""
+    },
+    ".git\\refs\\heads\\master": {
+      "size": 41,
+      "modified": "2026-04-28T12:31:37.185643",
+      "extension": ""
+    },
+    "modules\\core\\indexer.py": {
+      "size": 3526,
+      "modified": "2026-04-28T13:12:51.863527",
+      "extension": ".py"
+    },
+    "modules\\core\\lifecycle.py": {
+      "size": 3377,
+      "modified": "2026-04-28T13:10:20.992290",
+      "extension": ".py"
+    },
+    "modules\\core\\validator.py": {
+      "size": 4425,
+      "modified": "2026-04-28T13:11:36.311462",
+      "extension": ".py"
+    },
+    "modules\\storage\\reader.py": {
+      "size": 3994,
+      "modified": "2026-04-28T13:15:59.577931",
+      "extension": ".py"
+    },
+    "modules\\storage\\writer.py": {
+      "size": 4292,
+      "modified": "2026-04-28T12:20:01.166827",
+      "extension": ".py"
+    },
+    "modules\\versioning\\diff.py": {
+      "size": 4221,
+      "modified": "2026-04-28T13:17:01.382215",
+      "extension": ".py"
+    },
+    "modules\\versioning\\git_wrapper.py": {
+      "size": 6379,
+      "modified": "2026-04-28T13:14:44.874528",
+      "extension": ".py"
+    },
+    "modules\\versioning\\history.py": {
+      "size": 5550,
+      "modified": "2026-04-28T12:29:41.449292",
+      "extension": ".py"
+    },
+    "modules\\core\\__pycache__\\indexer.cpython-312.pyc": {
+      "size": 4697,
+      "modified": "2026-04-28T13:17:23.276013",
+      "extension": ".pyc"
+    },
+    "modules\\core\\__pycache__\\lifecycle.cpython-312.pyc": {
+      "size": 4498,
+      "modified": "2026-04-28T13:17:23.199600",
+      "extension": ".pyc"
+    },
+    "modules\\core\\__pycache__\\validator.cpython-312.pyc": {
+      "size": 5296,
+      "modified": "2026-04-28T13:17:23.268065",
+      "extension": ".pyc"
+    },
+    "modules\\storage\\__pycache__\\reader.cpython-312.pyc": {
+      "size": 4872,
+      "modified": "2026-04-28T13:08:50.800943",
+      "extension": ".pyc"
+    },
+    "modules\\versioning\\__pycache__\\diff.cpython-312.pyc": {
+      "size": 5150,
+      "modified": "2026-04-28T13:08:50.882313",
+      "extension": ".pyc"
+    },
+    "modules\\versioning\\__pycache__\\git_wrapper.cpython-312.pyc": {
+      "size": 6463,
+      "modified": "2026-04-28T13:08:50.780589",
+      "extension": ".pyc"
+    },
+    "modules\\versioning\\__pycache__\\history.cpython-312.pyc": {
+      "size": 6223,
+      "modified": "2026-04-28T13:08:50.237444",
+      "extension": ".pyc"
+    }
+  }
+}

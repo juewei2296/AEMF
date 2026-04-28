@@ -37,6 +37,41 @@ class GitWrapper:
                 'stderr': str(e)
             }
     
+    def get_status(self):
+        """获取 Git 状态（测试接口）"""
+        # 检查是否在 Git 仓库中
+        result = self._run_git(['rev-parse', '--is-inside-work-tree'])
+        if result['returncode'] != 0:
+            return {
+                'status': 'not_a_repo',
+                'branch': None,
+                'commit_count': 0
+            }
+        
+        # 获取当前分支
+        branch_result = self._run_git(['branch', '--show-current'])
+        branch = branch_result['stdout'] if branch_result['returncode'] == 0 else 'unknown'
+        
+        # 获取提交数量
+        count_result = self._run_git(['rev-list', '--count', 'HEAD'])
+        commit_count = 0
+        if count_result['returncode'] == 0:
+            try:
+                commit_count = int(count_result['stdout'])
+            except:
+                pass
+        
+        # 检查工作区状态
+        status_result = self._run_git(['status', '--porcelain'])
+        is_clean = status_result['returncode'] == 0 and len(status_result['stdout']) == 0
+        
+        return {
+            'status': 'ok',
+            'branch': branch,
+            'commit_count': commit_count,
+            'is_clean': is_clean
+        }
+    
     def init(self):
         """初始化仓库"""
         return self._run_git(['init'])
@@ -138,6 +173,8 @@ if __name__ == '__main__':
         command = sys.argv[1]
         if command == 'status':
             print(json.dumps(wrapper.status(), indent=2, ensure_ascii=False))
+        elif command == 'get_status':
+            print(json.dumps(wrapper.get_status(), indent=2, ensure_ascii=False))
         elif command == 'log':
             max_count = int(sys.argv[2]) if len(sys.argv) > 2 else 10
             print(json.dumps(wrapper.log(max_count=max_count), indent=2, ensure_ascii=False))
@@ -147,4 +184,4 @@ if __name__ == '__main__':
         else:
             print(f"未知命令: {command}")
     else:
-        print("用法: python git_wrapper.py [status|log|diff]")
+        print("用法: python git_wrapper.py [status|get_status|log|diff]")

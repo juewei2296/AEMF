@@ -36,6 +36,24 @@ class Diff:
                 'stderr': str(e)
             }
     
+    def compare_commits(self, commit1, commit2=None):
+        """对比两个提交的差异（测试接口）"""
+        args = ['diff']
+        if commit2:
+            args.extend([commit1, commit2])
+        else:
+            args.append(commit1)
+        
+        result = self._run_git(args)
+        if result['returncode'] == 0:
+            return {
+                'status': 'ok',
+                'commit1': commit1,
+                'commit2': commit2 or 'current',
+                'diff': result['stdout']
+            }
+        return {'status': 'error', 'message': result['stderr']}
+    
     def diff_files(self, file_path1, file_path2):
         """对比两个文件的差异"""
         try:
@@ -66,24 +84,6 @@ class Diff:
                 'message': f"对比失败: {str(e)}"
             }
     
-    def diff_commits(self, commit1, commit2=None):
-        """对比两个提交的差异"""
-        args = ['diff']
-        if commit2:
-            args.extend([commit1, commit2])
-        else:
-            args.append(commit1)
-        
-        result = self._run_git(args)
-        if result['returncode'] == 0:
-            return {
-                'status': 'ok',
-                'commit1': commit1,
-                'commit2': commit2 or 'current',
-                'diff': result['stdout']
-            }
-        return {'status': 'error', 'message': result['stderr']}
-    
     def diff_file_in_commit(self, file_path, commit_hash):
         """查看文件在某个提交中的变更"""
         args = ['show', f"{commit_hash}:{file_path}"]
@@ -110,7 +110,7 @@ if __name__ == '__main__':
         elif command == 'commits' and len(sys.argv) > 2:
             commit1 = sys.argv[2]
             commit2 = sys.argv[3] if len(sys.argv) > 3 else None
-            result = diff.diff_commits(commit1, commit2)
+            result = diff.compare_commits(commit1, commit2)
             print(json.dumps(result, indent=2, ensure_ascii=False))
         elif command == 'file' and len(sys.argv) > 3:
             file_path = sys.argv[2]

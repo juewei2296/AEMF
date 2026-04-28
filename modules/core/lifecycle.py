@@ -9,7 +9,7 @@ import os
 import json
 from pathlib import Path
 
-class LifecycleManager:
+class Lifecycle:
     """系统生命周期管理器"""
     
     def __init__(self, base_path=None):
@@ -86,7 +86,7 @@ class LifecycleManager:
 
 if __name__ == "__main__":
     import sys
-    manager = LifecycleManager()
+    manager = Lifecycle()
     
     if len(sys.argv) > 1:
         command = sys.argv[1]

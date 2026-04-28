@@ -17,18 +17,21 @@ class Indexer:
         self.base_path = Path(base_path) if base_path else Path.cwd()
         self.index_file = self.base_path / "history" / "file_index.json"
         
-    def build_index(self):
+    def build_index(self, path=None):
         """构建文件索引"""
+        scan_path = Path(path) if path else self.base_path
+        
         index = {
             "version": "1.0",
             "created_at": datetime.now().isoformat(),
+            "base_path": str(scan_path),
             "files": {}
         }
         
         # 扫描所有文件
-        for file_path in self.base_path.rglob("*"):
+        for file_path in scan_path.rglob("*"):
             if file_path.is_file() and not file_path.name.startswith('.'):
-                rel_path = str(file_path.relative_to(self.base_path))
+                rel_path = str(file_path.relative_to(scan_path))
                 
                 stat = file_path.stat()
                 index["files"][rel_path] = {
@@ -44,7 +47,7 @@ class Indexer:
             
         return {
             "status": "ok",
-            "file_count": len(index["files"]),
+            "count": len(index["files"]),
             "index_path": str(self.index_file)
         }
     
@@ -85,7 +88,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         command = sys.argv[1]
         if command == "build":
-            result = indexer.build_index()
+            path = sys.argv[2] if len(sys.argv) > 2 else None
+            result = indexer.build_index(path)
             print(json.dumps(result, indent=2, ensure_ascii=False))
         elif command == "search":
             keyword = sys.argv[2] if len(sys.argv) > 2 else None
@@ -95,4 +99,4 @@ if __name__ == "__main__":
         else:
             print(f"未知命令: {command}")
     else:
-        print("用法: python indexer.py [build|search] [keyword] [extension]")
+        print("用法: python indexer.py [build|search] [path|keyword] [extension]")
