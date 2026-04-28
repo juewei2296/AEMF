@@ -17,13 +17,13 @@ class History:
         self.base_path = Path(base_path) if base_path else Path.cwd()
         
     def _run_git(self, args):
-        """执行 Git 命令"""
+        """执行 Git 命令（强制UTF-8解码）"""
         try:
             result = subprocess.run(
                 ['git'] + args,
                 cwd=str(self.base_path),
                 capture_output=True,
-                text=True
+                encoding='utf-8'  # 强制使用UTF-8解码
             )
             return {
                 'returncode': result.returncode,
