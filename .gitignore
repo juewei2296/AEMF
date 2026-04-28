@@ -1,0 +1,40 @@
+# AEMF .gitignore
+
+# 临时文件
+_tmp_*.txt
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# 日志文件
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 构建产物
+*.egg-info/
+dist/
+build/
+
+# 敏感信息
+*.env
+*.key
+*.pem
