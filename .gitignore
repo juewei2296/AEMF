@@ -18,6 +18,12 @@ ENV/
 # 日志文件
 *.log
 
+# 运行时生成的数据文件
+history/file_index.json
+history/alerts.json
+history/monitor_log.json
+history/ci_results.json
+
 # IDE
 .vscode/
 .idea/
